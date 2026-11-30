@@ -1,3 +1,5 @@
+package Chapter1_p22;
+
 public class CommentExample {
     public static void main(String[] args){
         //한 줄 주석: 이 줄은 실행되지 않습니다.
